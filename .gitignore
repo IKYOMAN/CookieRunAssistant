@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+screen.png
+debug_*.png
+extracted_cards/
+macro.sh
+recorder.exe
